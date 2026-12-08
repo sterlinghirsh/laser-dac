@@ -70,7 +70,7 @@ function render() {
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
   points.forEach(function(point, i) {
-    // To simulate the behaviour of an actual laser, controlling the color
+    // To simulate the behavior of an actual laser, controlling the color
     // of the lasers is faster than moving the scanners to a position.
     // "Accurate and Efficient Drawing Method for Laser Projection" describes this as:
     // "... the command ‘turn on beam’ takes less time to execute than the actual ‘jump’ command."
